@@ -1,4 +1,4 @@
-# Terraform Migration — Bringing Existing AWS Resources Under Terraform
+# Terraform Migration Bringing Existing AWS Resources Under Terraform
 
 A simple guide to migrating **any** AWS resource that was created manually
 (or by another tool) into Terraform management with a worked **EC2
