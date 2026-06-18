@@ -237,3 +237,5 @@ terraform state show aws_instance.migrated_server
 
 **ONEIL KIMBI**
 Version: v1.0.0
+---
+⭐ *If these 7 labs helped you understand Docker, please give this repository a star!*
